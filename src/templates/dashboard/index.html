@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div class="p-4 bg-light rounded shadow-sm">
+  <h2 class="mb-2">Dashboard</h2>
+  <p class="text-muted">Welcome, {{ user.username }}. You are logged in.</p>
+  <ul class="mt-3">
+    <li>Your email: {{ user.email|default:"(not set)" }}</li>
+    <li>Date joined: {{ user.date_joined }}</li>
+    <li>Last login: {{ user.last_login }}</li>
+  </ul>
+</div>
+{% endblock %}
